@@ -625,7 +625,7 @@ class Manejador(BaseHTTPRequestHandler):
 
 
 def main():
-    with ThreadingHTTPServer(('0.0.0.0', 8000), Manejador) as servidor:
+    with ThreadingHTTPServer(('127.0.0.1', 8766), Manejador) as servidor:
         servidor.serve_forever()
 
 
